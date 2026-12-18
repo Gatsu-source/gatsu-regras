@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "_info": "Regras do Gatsu Optimizer. Só são aceitos IDs de ajustes que existem no programa e valores dentro dos limites deles. Nunca comandos.",
   "tweaks": [
     {
@@ -94,7 +94,826 @@
           "xefg",
           "optifg"
         ],
-        "note": "Neste jogo o Frame Gen da FSR via OptiScaler (caminho DLSSG → FSR FG) travou na abertura. Use primeiro o Frame Gen do próprio jogo, ou XeFG."
+        "note": "O Frame Gen do OptiScaler pelo caminho DLSSG → FSR FG travou o jogo na abertura. O jogo tem FG próprio (FSR FG e DLSS FG): use o dele."
+      },
+      {
+        "match": "Forza Horizon 6",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "O jogo só tem DLSS Frame Generation (RTX 40/50). Nas outras placas o Frame Gen pelo OptiScaler deu rastro no HUD e travamento (FHE01): use só o upscaling."
+      },
+      {
+        "match": "Ghost of Tsushima",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "O jogo tem FSR 3 Frame Generation próprio e deixa usar junto com DLSS/XeSS. Evite o overlay do RivaTuner com o FG ligado (pode travar)."
+      },
+      {
+        "match": "ARC Raiders",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Battlefield",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Call of Duty",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Marathon",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Marvel Rivals",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "NARAKA",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "THE FINALS",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "The First Descendant",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "War Thunder",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Squad",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Wuthering Waves",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Zenless Zone Zero",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Gray Zone Warfare",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Dune: Awakening",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "NBA 2K",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Deceit 2",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Pax Dei",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Mortal Online 2",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "AION 2",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Darktide",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Grand Theft Auto V",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "F1® 25",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "F1 25",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "EXFIL",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Bodycam",
+        "fgOrder": [
+          "native"
+        ],
+        "note": "Jogo online com anti-cheat: NÃO use o OptiScaler aqui (risco de banimento). Use o upscaling e o Frame Generation do próprio jogo."
+      },
+      {
+        "match": "Alan Wake 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Avatar: Frontiers of Pandora",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Black Myth: Wukong",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Borderlands 4",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Clair Obscur: Expedition 33",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "CONTROL Resonant",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Cronos: The New Dawn",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Cyberpunk 2077",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "DEATH STRANDING 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Dragon's Dogma 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Dying Light 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Dying Light: The Beast",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Farming Simulator 25",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Frostpunk 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "God of War Ragnarök",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Hell is Us",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Hogwarts Legacy",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "inZOI",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Keeper",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Lords of the Fallen",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Mafia: The Old Country",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Monster Hunter Wilds",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Onimusha: Way of the Sword",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "PRAGMATA",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Resident Evil Requiem",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Satisfactory",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "STAR WARS Zero Company",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Outer Worlds 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Talos Principle: Reawakened",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Witcher 3",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Titan Quest II",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Bloodlines 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Yakuza Kiwami 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Yakuza Kiwami 3",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Halo: Campaign Evolved",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Gears of War: E-Day",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "High On Life 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Mortal Shell II",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Blood of Dawnwalker",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Sinking City 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "LEGO® Batman",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Styx: Blades of Greed",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Resonance: A Plague Tale Legacy",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Enotria",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Assassin's Creed Black Flag Resynced",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Conan Exiles Enhanced",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Train Sim World",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Way of the Hunter 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Solasta II",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Wreckfest 2",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "RuneScape: Dragonwilds",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Nightingale",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Subliminal",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Supraworld",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Sengoku Dynasty",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Bellwright",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Hogwarts",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Spider-Man",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Ratchet & Clank",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Horizon Forbidden West",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "The Last of Us",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Starfield",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
+      },
+      {
+        "match": "Forspoken",
+        "fgOrder": [
+          "native",
+          "xefg",
+          "fsrfg",
+          "optifg"
+        ],
+        "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
       }
     ]
   }
