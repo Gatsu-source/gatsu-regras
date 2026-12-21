@@ -947,7 +947,224 @@
       "updated": "2026-12-20T18:06:19Z",
       "issues": 7,
       "gpu": "todas",
-      "needs": ""
+      "needs": "",
+      "hint": "",
+      "features": [
+        {
+          "id": "mfg",
+          "title": "Frame Gen do jogo em 3x a 6x",
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40"
+          ],
+          "tags": [
+            "DLSS-FG"
+          ],
+          "help": "Libera o Frame Generation do próprio jogo (o DLSS da NVIDIA) acima de 2x na sua placa. Depois escolha o multiplicador no menu de vídeo do jogo. Com isso ligado, o Frame Generation do OptiScaler (item 7) fica parado e quem gera os quadros é o jogo. Não use em jogo online.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "O jogo fica com o Frame Gen normal dele.",
+              "set": [
+                [
+                  "DLSSG",
+                  "MfgUnlock",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "4x",
+              "label": "Até 4x",
+              "help": "O jogo passa a oferecer 3x e 4x.",
+              "set": [
+                [
+                  "DLSSG",
+                  "MfgUnlock",
+                  "true"
+                ],
+                [
+                  "DLSSG",
+                  "AmpereMfgMaxFrames",
+                  "3"
+                ],
+                [
+                  "DLSSG",
+                  "AdaMfgMaxFrames",
+                  "3"
+                ],
+                [
+                  "DLSSG",
+                  "AmpereMfgOptimized",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "v": "6x",
+              "label": "Até 6x",
+              "help": "O jogo passa a oferecer até 6x. Só vale com FPS base alto e monitor rápido.",
+              "set": [
+                [
+                  "DLSSG",
+                  "MfgUnlock",
+                  "true"
+                ],
+                [
+                  "DLSSG",
+                  "AmpereMfgMaxFrames",
+                  "5"
+                ],
+                [
+                  "DLSSG",
+                  "AdaMfgMaxFrames",
+                  "5"
+                ],
+                [
+                  "DLSSG",
+                  "AmpereMfgOptimized",
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "rtx40": "4x",
+            "default": "off"
+          },
+          "noAntiCheat": true
+        },
+        {
+          "id": "smooth",
+          "title": "Smooth Motion (Frame Gen do driver NVIDIA)",
+          "families": [
+            "rtx30",
+            "rtx40"
+          ],
+          "help": "O driver da NVIDIA gera quadros extras em qualquer jogo, mesmo nos que não têm Frame Generation. Na RTX 30 essa versão libera isso. Precisa do driver 571.86 ou mais novo. Não junte com outro Frame Gen.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "DLSSG",
+                  "SmoothMotion",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "Use com o Frame Generation do item 7 desligado.",
+              "set": [
+                [
+                  "DLSSG",
+                  "SmoothMotion",
+                  "true"
+                ],
+                [
+                  "SmoothMotion",
+                  "EnableNVSmooth30",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          },
+          "bestNoFg": "on",
+          "noAntiCheat": true
+        },
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "leve",
+              "label": "Leve",
+              "help": "Modelo menor, uma passada, antes do upscaling: custa bem menos.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Preset",
+                  "2"
+                ],
+                [
+                  "DlssNr",
+                  "Passes",
+                  "1"
+                ],
+                [
+                  "DlssNr",
+                  "RunBeforeSR",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "v": "forte",
+              "label": "Forte",
+              "help": "Modelo original, duas passadas: efeito mais forte, custa o dobro.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Preset",
+                  "1"
+                ],
+                [
+                  "DlssNr",
+                  "Passes",
+                  "2"
+                ],
+                [
+                  "DlssNr",
+                  "RunBeforeSR",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
     },
     {
       "id": "optiscaler-nightly",
@@ -957,28 +1174,70 @@
       "highlight": "A versão de teste oficial, montada todo dia: o OptiScaler 10 com as novidades antes de chegarem na versão estável.",
       "gpu": "todas",
       "needs": "",
-      "tag": "nightly-20261220",
-      "published": "2026-12-20T04:07:35Z",
+      "tag": "nightly-20261221",
+      "published": "2026-12-21T04:07:27Z",
       "prerelease": true,
       "files": [
         {
-          "name": "OptiScaler_v10.0.0-pre1_20261220_badcda70.7z",
-          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261220/OptiScaler_v10.0.0-pre1_20261220_badcda70.7z",
-          "sha256": "da1da76b88e78365d64c4b3d01c04c177ce7d20666d1225d1ad9b4a483246d52",
-          "size": 73031130
+          "name": "OptiScaler_v10.0.0-pre1_20261221_08d1e649.7z",
+          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261221/OptiScaler_v10.0.0-pre1_20261221_08d1e649.7z",
+          "sha256": "f68d9f2d0888ca60d83f7e951345e212eccf371ea26f65492fbd5d6b77dc7dbd",
+          "size": 73029580
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "link": "https://www.virustotal.com/gui/file/da1da76b88e78365d64c4b3d01c04c177ce7d20666d1225d1ad9b4a483246d52",
-        "checkedAt": "2026-12-21T03:16:27Z"
+        "total": 61,
+        "link": "https://www.virustotal.com/gui/file/f68d9f2d0888ca60d83f7e951345e212eccf371ea26f65492fbd5d6b77dc7dbd",
+        "checkedAt": "2026-12-21T05:19:30Z"
       },
-      "verifiedAt": "2026-12-21T03:16:27Z",
+      "verifiedAt": "2026-12-21T05:19:30Z",
       "stars": 274,
-      "updated": "2026-12-20T23:14:54Z",
-      "issues": 3
+      "updated": "2026-12-21T04:07:26Z",
+      "issues": 3,
+      "hint": "",
+      "features": [
+        {
+          "id": "dmfg",
+          "title": "Frame Gen dinâmico",
+          "help": "Com o Frame Gen em 3x ou 4x pelo XeSS FG, o multiplicador sobe e desce sozinho para ficar no limite de FPS. Usa o mínimo de quadros gerados que dá conta, então o atraso e as falhas na imagem diminuem.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "O multiplicador fica fixo no que você escolheu.",
+              "set": [
+                [
+                  "XeFG",
+                  "DynamicMFG",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "Sobe e desce sozinho até o limite de FPS.",
+              "set": [
+                [
+                  "XeFG",
+                  "DynamicMFG",
+                  "true"
+                ],
+                [
+                  "XeFG",
+                  "FramerateTargetDMFG",
+                  "auto"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "on"
+          }
+        }
+      ]
     },
     {
       "id": "dagherbou-dlssnr",
@@ -1009,7 +1268,73 @@
       "verifiedAt": "2026-12-21T03:16:43Z",
       "stars": 884,
       "updated": "2026-09-04T16:16:10Z",
-      "issues": 30
+      "issues": 30,
+      "hint": "",
+      "features": [
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "Efeito completo.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Intensity",
+                  "auto"
+                ]
+              ]
+            },
+            {
+              "v": "suave",
+              "label": "Suave",
+              "help": "Efeito mais discreto, mais perto da imagem original.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Intensity",
+                  "0.6"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
     },
     {
       "id": "skynizz-dlss5",
@@ -1040,7 +1365,168 @@
       "verifiedAt": "2026-12-21T03:16:59Z",
       "stars": 109,
       "updated": "2026-10-19T22:29:49Z",
-      "issues": 7
+      "issues": 7,
+      "hint": "",
+      "features": [
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "leve",
+              "label": "Leve",
+              "help": "Roda antes do upscaling e reaproveita o resultado entre os quadros: custa bem menos.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSr",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "CacheEnabled",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "v": "completo",
+              "label": "Completo",
+              "help": "Roda em todo quadro, depois do upscaling: imagem mais firme, custa mais.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSr",
+                  "false"
+                ],
+                [
+                  "DlssNr",
+                  "CacheEnabled",
+                  "false"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        },
+        {
+          "id": "speckle",
+          "title": "Limpar pontinhos do ray tracing",
+          "help": "Tira os pontinhos claros e escuros que aparecem nas sombras com ray tracing quando você gira a câmera rápido (antes que o upscaler e o Frame Gen espalhem). Custa pouco.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "FrameGen",
+                  "SpeckleCleanup",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "",
+              "set": [
+                [
+                  "FrameGen",
+                  "SpeckleCleanup",
+                  "true"
+                ],
+                [
+                  "FrameGen",
+                  "SpeckleCleanupStrength",
+                  "auto"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        },
+        {
+          "id": "automfg",
+          "title": "Multiplicador automático do Frame Gen",
+          "families": [
+            "rtx50"
+          ],
+          "tags": [
+            "DLSS-FG"
+          ],
+          "help": "Escolhe sozinho entre 2x e 6x no Frame Gen da NVIDIA para ficar logo abaixo da taxa do monitor.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "FrameGen",
+                  "AutoMultiplier",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "",
+              "set": [
+                [
+                  "FrameGen",
+                  "AutoMultiplier",
+                  "true"
+                ],
+                [
+                  "FrameGen",
+                  "AutoMultiplierTarget",
+                  "auto"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "on"
+          },
+          "noAntiCheat": true
+        }
+      ]
     },
     {
       "id": "klebermotta-mfg-rtx40",
@@ -1071,7 +1557,137 @@
       "verifiedAt": "2026-12-21T03:17:15Z",
       "stars": 20,
       "updated": "2026-09-06T04:52:53Z",
-      "issues": 0
+      "issues": 0,
+      "hint": "",
+      "features": [
+        {
+          "id": "mfg",
+          "title": "Frame Gen do jogo em 3x a 6x",
+          "families": [
+            "rtx40"
+          ],
+          "tags": [
+            "DLSS-FG"
+          ],
+          "help": "Libera o Frame Generation do próprio jogo (o DLSS da NVIDIA) acima de 2x na RTX 40. Com isso ligado, o Frame Generation do OptiScaler (item 7) fica parado. Não use em jogo online.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "MfgUnlock",
+                  "Enabled",
+                  "false"
+                ],
+                [
+                  "MfgUnlock",
+                  "ForceMultiplier",
+                  "auto"
+                ]
+              ]
+            },
+            {
+              "v": "jogo",
+              "label": "Escolher no jogo",
+              "help": "O jogo passa a oferecer 3x e 4x no menu dele.",
+              "set": [
+                [
+                  "MfgUnlock",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "MfgUnlock",
+                  "ForceMultiplier",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "v": "3x",
+              "label": "Forçar 3x",
+              "help": "Para jogos que só têm Frame Gen ligado ou desligado.",
+              "set": [
+                [
+                  "MfgUnlock",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "MfgUnlock",
+                  "ForceMultiplier",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "v": "4x",
+              "label": "Forçar 4x",
+              "help": "Para jogos que só têm Frame Gen ligado ou desligado.",
+              "set": [
+                [
+                  "MfgUnlock",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "MfgUnlock",
+                  "ForceMultiplier",
+                  "4"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "rtx40": "jogo",
+            "default": "off"
+          },
+          "noAntiCheat": true
+        },
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "Liga o DLSS 5 Neural Rendering.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
     },
     {
       "id": "y4my4m-multipass-mfg",
@@ -1102,7 +1718,120 @@
       "verifiedAt": "2026-12-21T03:17:31Z",
       "stars": 44,
       "updated": "2026-09-06T08:21:55Z",
-      "issues": 3
+      "issues": 3,
+      "hint": "",
+      "features": [
+        {
+          "id": "mfg",
+          "title": "Frame Gen do jogo em 3x e 4x",
+          "families": [
+            "rtx40"
+          ],
+          "tags": [
+            "DLSS-FG"
+          ],
+          "help": "Libera o Frame Generation do próprio jogo (o DLSS da NVIDIA) acima de 2x na RTX 40. Escolha o multiplicador no menu do jogo. Com isso ligado, o Frame Generation do OptiScaler (item 7) fica parado. Não use em jogo online.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "DLSSG",
+                  "AdaMfgUnlock",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "",
+              "set": [
+                [
+                  "DLSSG",
+                  "AdaMfgUnlock",
+                  "true"
+                ],
+                [
+                  "DLSSG",
+                  "AdaBlackwellKernels",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "rtx40": "on",
+            "default": "off"
+          },
+          "noAntiCheat": true
+        },
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "leve",
+              "label": "Uma passada",
+              "help": "",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Passes",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "v": "forte",
+              "label": "Duas passadas",
+              "help": "Efeito mais forte, custa o dobro.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Passes",
+                  "2"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
     },
     {
       "id": "zachhembree-fsr-rr",
@@ -1133,7 +1862,9 @@
       "verifiedAt": "2026-12-21T03:17:47Z",
       "stars": 40,
       "updated": "2026-05-26T03:45:52Z",
-      "issues": 0
+      "issues": 0,
+      "hint": "Versão de teste (alpha). No jogo, ligue o ray tracing e o Ray Reconstruction: esta versão usa o FSR Ray Regeneration da AMD no lugar.",
+      "features": []
     },
     {
       "id": "janblade-f5",
@@ -1163,8 +1894,118 @@
       },
       "verifiedAt": "2026-12-21T03:18:07Z",
       "stars": 325,
-      "updated": "2026-12-20T05:06:30Z",
-      "issues": 51
+      "updated": "2026-12-21T04:31:07Z",
+      "issues": 51,
+      "hint": "",
+      "features": [
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "leve",
+              "label": "Leve",
+              "help": "Modelo menor (metade do custo) e reaproveita detalhe entre os quadros.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Preset",
+                  "2"
+                ],
+                [
+                  "DlssNr",
+                  "DetailReuse",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "v": "completo",
+              "label": "Completo",
+              "help": "Modelo principal em todo quadro: efeito mais forte, custa mais.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "Preset",
+                  "1"
+                ],
+                [
+                  "DlssNr",
+                  "DetailReuse",
+                  "false"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        },
+        {
+          "id": "fakehdr",
+          "title": "HDR falso (monitor sem HDR)",
+          "help": "Dá um contraste mais forte e um brilho leve em volta das luzes, parecido com HDR, em monitor comum.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "",
+              "set": [
+                [
+                  "FakeHDR",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "",
+              "set": [
+                [
+                  "FakeHDR",
+                  "Enabled",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
     },
     {
       "id": "rayz0rum-optinr",
@@ -1195,7 +2036,87 @@
       "verifiedAt": "2026-12-21T03:20:27Z",
       "stars": 10,
       "updated": "2026-09-12T23:27:21Z",
-      "issues": 0
+      "issues": 0,
+      "hint": "",
+      "features": [
+        {
+          "id": "nr",
+          "title": "DLSS 5 Neural Rendering",
+          "nr": true,
+          "families": [
+            "rtx20",
+            "rtx30",
+            "rtx40",
+            "rtx50"
+          ],
+          "help": "Uma rede neural da NVIDIA redesenha luz, sombra, pele e materiais em cima da imagem do jogo. Fica bonito, mas pesa bastante na placa. Para ligar ou desligar dentro do jogo, use o menu do OptiScaler.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Sem DLSS 5: nenhum custo extra.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "on",
+              "label": "Ligado",
+              "help": "Liga o DLSS 5 Neural Rendering.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
+    }
+  ],
+  "optiNrRuntimes": [
+    {
+      "sha256": "2bc19bc09a7b89dd44f73e2ac0108fcc586e2154bdd0830f242f4f040e28789f",
+      "name": "NVIDIA 310.9.16 (original)",
+      "families": [
+        "rtx50"
+      ]
+    },
+    {
+      "sha256": "e16bcf15e16e13f527491cdf7845b2fe6521a738d8f7c9c721866a8496e1fc8e",
+      "name": "NVIDIA 310.8 (original)",
+      "families": [
+        "rtx50"
+      ]
+    },
+    {
+      "sha256": "cdfa6c1ec784867182164c7836f324f087b5c9f374d0c9fe46f54999feabf3ed",
+      "name": "ShortFuse 310.9.16 (feita para RTX 20, 30 e 40)",
+      "families": [
+        "rtx20",
+        "rtx30",
+        "rtx40",
+        "rtx50"
+      ]
+    },
+    {
+      "sha256": "e67dee209320cdafe0e93e45675d7aa34323a53acc57a72b2e40a181581c989a",
+      "name": "ShortFuse 310.8 (feita para RTX 20, 30 e 40)",
+      "families": [
+        "rtx20",
+        "rtx30",
+        "rtx40",
+        "rtx50"
+      ]
     }
   ]
 }
