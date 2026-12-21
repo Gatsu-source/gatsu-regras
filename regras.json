@@ -945,7 +945,257 @@
       "verifiedAt": "2026-12-21T03:01:00Z",
       "stars": 133,
       "updated": "2026-12-20T18:06:19Z",
+      "issues": 7,
+      "gpu": "todas",
+      "needs": ""
+    },
+    {
+      "id": "optiscaler-nightly",
+      "name": "OptiScaler Nightly (oficial)",
+      "author": "Equipe OptiScaler",
+      "repo": "optiscaler/OptiScaler-nightly",
+      "highlight": "A versão de teste oficial, montada todo dia: o OptiScaler 10 com as novidades antes de chegarem na versão estável.",
+      "gpu": "todas",
+      "needs": "",
+      "tag": "nightly-20261220",
+      "published": "2026-12-20T04:07:35Z",
+      "prerelease": true,
+      "files": [
+        {
+          "name": "OptiScaler_v10.0.0-pre1_20261220_badcda70.7z",
+          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261220/OptiScaler_v10.0.0-pre1_20261220_badcda70.7z",
+          "sha256": "da1da76b88e78365d64c4b3d01c04c177ce7d20666d1225d1ad9b4a483246d52",
+          "size": 73031130
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "link": "https://www.virustotal.com/gui/file/da1da76b88e78365d64c4b3d01c04c177ce7d20666d1225d1ad9b4a483246d52",
+        "checkedAt": "2026-12-21T03:16:27Z"
+      },
+      "verifiedAt": "2026-12-21T03:16:27Z",
+      "stars": 274,
+      "updated": "2026-12-20T23:14:54Z",
+      "issues": 3
+    },
+    {
+      "id": "dagherbou-dlssnr",
+      "name": "OptiScaler DLSSNR",
+      "author": "Dagherbou",
+      "repo": "Dagherbou/OptiScaler_DLSSNR",
+      "highlight": "A primeira com DLSS 5 Neural Rendering no OptiScaler (jogos DX12). É a base de várias outras desta lista. Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "gpu": "nvidia-rtx",
+      "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "tag": "v0.2.0-dlssnr",
+      "published": "2026-09-03T19:49:55Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "OptiScaler-DLSSNR-v0.2.0.zip",
+          "url": "https://github.com/Dagherbou/OptiScaler_DLSSNR/releases/download/v0.2.0-dlssnr/OptiScaler-DLSSNR-v0.2.0.zip",
+          "sha256": "8eece7a4d7de6de5917f0c99ac60540b2d77022e7699bba717b0a6d9e1829bce",
+          "size": 130486024
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "link": "https://www.virustotal.com/gui/file/8eece7a4d7de6de5917f0c99ac60540b2d77022e7699bba717b0a6d9e1829bce",
+        "checkedAt": "2026-12-21T03:16:43Z"
+      },
+      "verifiedAt": "2026-12-21T03:16:43Z",
+      "stars": 884,
+      "updated": "2026-09-04T16:16:10Z",
+      "issues": 30
+    },
+    {
+      "id": "skynizz-dlss5",
+      "name": "OptiScaler DLSS 5",
+      "author": "Skynizz",
+      "repo": "Skynizz/optiscaler-dlss5",
+      "highlight": "DLSS 5 bem mais barato e com menos tremulação, limpeza dos pontinhos de sombra em movimento e Frame Gen em jogos que não têm. Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "gpu": "nvidia-rtx",
+      "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "tag": "v1.3.0",
+      "published": "2026-10-19T22:30:01Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "OptiScaler-DLSS5-1.3.0-win-x64.zip",
+          "url": "https://github.com/Skynizz/optiscaler-dlss5/releases/download/v1.3.0/OptiScaler-DLSS5-1.3.0-win-x64.zip",
+          "sha256": "2f0ee88ac00848602c1422db19c29b3c992d3e0039675aa900a3cde9cf05dd8a",
+          "size": 6714186
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "link": "https://www.virustotal.com/gui/file/2f0ee88ac00848602c1422db19c29b3c992d3e0039675aa900a3cde9cf05dd8a",
+        "checkedAt": "2026-12-21T03:16:59Z"
+      },
+      "verifiedAt": "2026-12-21T03:16:59Z",
+      "stars": 109,
+      "updated": "2026-10-19T22:29:49Z",
       "issues": 7
+    },
+    {
+      "id": "klebermotta-mfg-rtx40",
+      "name": "DLSS 5 + MFG RTX 40",
+      "author": "KleberMotta",
+      "repo": "KleberMotta/OptiScaler-DLSS5-MFG-RTX40",
+      "highlight": "O Frame Gen do próprio jogo em 3x, 4x ou 6x na RTX 40, sem ReShade, junto com o DLSS 5 Neural Rendering.",
+      "gpu": "rtx40",
+      "needs": "",
+      "tag": "v0.2.0-mfg1",
+      "published": "2026-09-06T04:52:54Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "OptiScaler-DLSS5-MFG-RTX40-v0.2.0-mfg1.zip",
+          "url": "https://github.com/KleberMotta/OptiScaler-DLSS5-MFG-RTX40/releases/download/v0.2.0-mfg1/OptiScaler-DLSS5-MFG-RTX40-v0.2.0-mfg1.zip",
+          "sha256": "d64b543dce2f32d71793578154c76c5b6cabfb2da29d95fd27c90713dd1a5c3d",
+          "size": 130514630
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "link": "https://www.virustotal.com/gui/file/d64b543dce2f32d71793578154c76c5b6cabfb2da29d95fd27c90713dd1a5c3d",
+        "checkedAt": "2026-12-21T03:17:15Z"
+      },
+      "verifiedAt": "2026-12-21T03:17:15Z",
+      "stars": 20,
+      "updated": "2026-09-06T04:52:53Z",
+      "issues": 0
+    },
+    {
+      "id": "y4my4m-multipass-mfg",
+      "name": "DLSSNR Multipass + MFG",
+      "author": "y4my4my4m",
+      "repo": "y4my4my4m/OptiScaler_DLSSNR_Multipass_MFG",
+      "highlight": "DLSS 5 Neural Rendering em várias passadas e o desbloqueio de Frame Gen múltiplo na RTX 40 (o mesmo usado em outras desta lista). Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "gpu": "rtx40",
+      "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "tag": "v10.0.0-dev-fork-y4my4my4m-v4",
+      "published": "2026-09-05T18:36:07Z",
+      "prerelease": true,
+      "files": [
+        {
+          "name": "OptiScaler_v10.0.0-dev-fork-y4my4my4m-v4_20260905.7z",
+          "url": "https://github.com/y4my4my4m/OptiScaler_DLSSNR_Multipass_MFG/releases/download/v10.0.0-dev-fork-y4my4my4m-v4/OptiScaler_v10.0.0-dev-fork-y4my4my4m-v4_20260905.7z",
+          "sha256": "0bed87519412cda1f182cf303aff42c390b8ada1196ba2de158ba0c2a8b4e4b8",
+          "size": 56062863
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 62,
+        "link": "https://www.virustotal.com/gui/file/0bed87519412cda1f182cf303aff42c390b8ada1196ba2de158ba0c2a8b4e4b8",
+        "checkedAt": "2026-12-21T03:17:31Z"
+      },
+      "verifiedAt": "2026-12-21T03:17:31Z",
+      "stars": 44,
+      "updated": "2026-09-06T08:21:55Z",
+      "issues": 3
+    },
+    {
+      "id": "zachhembree-fsr-rr",
+      "name": "FSR Ray Regeneration",
+      "author": "ZachHembree",
+      "repo": "ZachHembree/OptiScaler",
+      "highlight": "Troca o DLSS Ray Reconstruction pelo FSR Ray Regeneration da AMD: ray tracing mais limpo em placas AMD.",
+      "gpu": "amd-intel",
+      "needs": "",
+      "tag": "alpha-1",
+      "published": "2026-05-09T23:43:30Z",
+      "prerelease": true,
+      "files": [
+        {
+          "name": "OptiScaler-FSR-RR-11.7z",
+          "url": "https://github.com/ZachHembree/OptiScaler/releases/download/alpha-1/OptiScaler-FSR-RR-11.7z",
+          "sha256": "ebd00d958257e2e03ceb057cb4b505dee0e3ca46c136db377db49db865cf3b58",
+          "size": 54089301
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "link": "https://www.virustotal.com/gui/file/ebd00d958257e2e03ceb057cb4b505dee0e3ca46c136db377db49db865cf3b58",
+        "checkedAt": "2026-12-21T03:17:47Z"
+      },
+      "verifiedAt": "2026-12-21T03:17:47Z",
+      "stars": 40,
+      "updated": "2026-05-26T03:45:52Z",
+      "issues": 0
+    },
+    {
+      "id": "janblade-f5",
+      "name": "F5 DLSSNR Multipass",
+      "author": "janblade",
+      "repo": "janblade/OptiScaler-F5-DLSSNR-Multipass",
+      "highlight": "DLSS 5 Neural Rendering com visuais prontos, até em jogos sem DLSS, e Frame Gen (DLSS, XeFG e FSR) em DX11, DX12 e Vulkan. Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "gpu": "todas",
+      "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "tag": "v0.1.43",
+      "published": "2026-12-20T04:41:58Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "v0.1.43-Optiscaler-F5.zip",
+          "url": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/download/v0.1.43/v0.1.43-Optiscaler-F5.zip",
+          "sha256": "405646d9a7d931cc841d3906ae92b15e2496edd0e3fdfaaf880fbe21b0edcbb5",
+          "size": 206173436
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "link": "https://www.virustotal.com/gui/file/405646d9a7d931cc841d3906ae92b15e2496edd0e3fdfaaf880fbe21b0edcbb5",
+        "checkedAt": "2026-12-21T03:18:07Z"
+      },
+      "verifiedAt": "2026-12-21T03:18:07Z",
+      "stars": 325,
+      "updated": "2026-12-20T05:06:30Z",
+      "issues": 51
+    },
+    {
+      "id": "rayz0rum-optinr",
+      "name": "OptiNR",
+      "author": "Rayz0rum",
+      "repo": "Rayz0rum/OptiScalerVFI",
+      "highlight": "DLSS 5 Neural Rendering aplicado depois do upscaling e antes da interface do jogo ser desenhada. Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "gpu": "nvidia-rtx",
+      "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
+      "tag": "optinr-test-3",
+      "published": "2026-09-05T21:11:32Z",
+      "prerelease": true,
+      "files": [
+        {
+          "name": "OptiNR-TestBuild-3.zip",
+          "url": "https://github.com/Pathz0rum/OptiScalerVFI/releases/download/optinr-test-3/OptiNR-TestBuild-3.zip",
+          "sha256": "998d3c429cc4ac1689d58b2c4d628e74aa2b67105a7a34ee9bcde8d983e5b65d",
+          "size": 130216776
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "link": "https://www.virustotal.com/gui/file/998d3c429cc4ac1689d58b2c4d628e74aa2b67105a7a34ee9bcde8d983e5b65d",
+        "checkedAt": "2026-12-21T03:20:27Z"
+      },
+      "verifiedAt": "2026-12-21T03:20:27Z",
+      "stars": 10,
+      "updated": "2026-09-12T23:27:21Z",
+      "issues": 0
     }
   ]
 }
