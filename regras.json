@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "_info": "Regras do Gatsu Optimizer. Só são aceitos IDs de ajustes que existem no programa e valores dentro dos limites deles. Nunca comandos.",
   "tweaks": [
     {
@@ -916,5 +916,36 @@
         "note": "Este jogo tem Frame Generation próprio (FSR FG, funciona em qualquer placa): ligue no menu de vídeo do jogo. O OptiScaler fica só com o upscaling, sem rastro no HUD."
       }
     ]
-  }
+  },
+  "optiMods": [
+    {
+      "id": "shyvortex-nr-mfg",
+      "name": "NR PreSR + MFG",
+      "author": "ShyVortex",
+      "repo": "ShyVortex/OptiScaler-NR-PreSR-MFG",
+      "highlight": "Frame Gen até 6x em RTX 20, 30 e 40 (e XeMFG em AMD e Intel), Smooth Motion na RTX 30 e o DLSS 5 Neural Rendering mais leve.",
+      "tag": "v0.10.16",
+      "published": "2026-12-19T18:02:16Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "OptiScaler-NR-v0.10.16.zip",
+          "url": "https://github.com/ShyVortex/OptiScaler-NR-PreSR-MFG/releases/download/v0.10.16/OptiScaler-NR-v0.10.16.zip",
+          "sha256": "61df2f8345e5c59b96f789780cc34bd3509fe0374350a7f00273c099d60105cd",
+          "size": 180672989
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "link": "https://www.virustotal.com/gui/file/61df2f8345e5c59b96f789780cc34bd3509fe0374350a7f00273c099d60105cd",
+        "checkedAt": "2026-12-21T03:01:00Z"
+      },
+      "verifiedAt": "2026-12-21T03:01:00Z",
+      "stars": 133,
+      "updated": "2026-12-20T18:06:19Z",
+      "issues": 7
+    }
+  ]
 }
