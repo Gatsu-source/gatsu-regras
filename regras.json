@@ -923,31 +923,31 @@
       "name": "NR PreSR + MFG",
       "author": "ShyVortex",
       "repo": "ShyVortex/OptiScaler-NR-PreSR-MFG",
-      "highlight": "Frame Gen até 6x em RTX 20, 30 e 40 (e XeMFG em AMD e Intel), Smooth Motion na RTX 30 e o DLSS 5 Neural Rendering mais leve.",
-      "tag": "v0.10.16",
-      "published": "2026-12-19T18:02:16Z",
+      "highlight": "Frame Gen até 6x em RTX 20, 30 e 40, Frame Gen do XeSS até 6x em AMD e Intel, Smooth Motion na RTX 30 e o DLSS 5 Neural Rendering mais leve.",
+      "gpu": "todas",
+      "needs": "",
+      "tag": "v0.10.17",
+      "published": "2026-12-21T15:53:15Z",
       "prerelease": false,
       "files": [
         {
-          "name": "OptiScaler-NR-v0.10.16.zip",
-          "url": "https://github.com/ShyVortex/OptiScaler-NR-PreSR-MFG/releases/download/v0.10.16/OptiScaler-NR-v0.10.16.zip",
-          "sha256": "61df2f8345e5c59b96f789780cc34bd3509fe0374350a7f00273c099d60105cd",
-          "size": 180672989
+          "name": "OptiScaler-NR-v0.10.17.zip",
+          "url": "https://github.com/ShyVortex/OptiScaler-NR-PreSR-MFG/releases/download/v0.10.17/OptiScaler-NR-v0.10.17.zip",
+          "sha256": "da5a3da938c70ba4b2e28bab231535ebdc0e48da65b0a1b1c3c6e171e2dabffd",
+          "size": 180700513
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "link": "https://www.virustotal.com/gui/file/61df2f8345e5c59b96f789780cc34bd3509fe0374350a7f00273c099d60105cd",
-        "checkedAt": "2026-12-21T03:01:00Z"
+        "total": 67,
+        "link": "https://www.virustotal.com/gui/file/da5a3da938c70ba4b2e28bab231535ebdc0e48da65b0a1b1c3c6e171e2dabffd",
+        "checkedAt": "2026-12-21T18:23:14Z"
       },
-      "verifiedAt": "2026-12-21T03:01:00Z",
-      "stars": 133,
-      "updated": "2026-12-20T18:06:19Z",
-      "issues": 7,
-      "gpu": "todas",
-      "needs": "",
+      "verifiedAt": "2026-12-21T18:23:14Z",
+      "stars": 134,
+      "updated": "2026-12-21T15:53:15Z",
+      "issues": 8,
       "hint": "",
       "features": [
         {
@@ -1035,6 +1035,103 @@
             "default": "off"
           },
           "noAntiCheat": true
+        },
+        {
+          "id": "xemfg",
+          "title": "Frame Gen até 6x (XeSS FG)",
+          "families": [
+            "rdna2",
+            "rdna3",
+            "rdna4",
+            "rdna2igpu",
+            "rdna3igpu",
+            "rdna35igpu",
+            "arca",
+            "arcb"
+          ],
+          "noAntiCheat": true,
+          "help": "Libera o Frame Generation do XeSS acima de 4x em placas AMD e Intel. O multiplicador sobe e desce sozinho para chegar na taxa do monitor, usando o mínimo de quadros gerados (menos atraso e menos falhas). Use com o Frame Generation do item 7 ligado no XeSS FG (3x β ou 4x β).",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "O Frame Gen fica no multiplicador do item 7.",
+              "set": [
+                [
+                  "XeMFG",
+                  "UnlockMFG",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "auto4",
+              "label": "Automático até 4x",
+              "help": "Sobe até 4x só quando precisa.",
+              "set": [
+                [
+                  "XeMFG",
+                  "UnlockMFG",
+                  "true"
+                ],
+                [
+                  "XeMFG",
+                  "Source",
+                  "OptiScaler"
+                ],
+                [
+                  "XeMFG",
+                  "MaxInterpolatedFrames",
+                  "3"
+                ],
+                [
+                  "XeMFG",
+                  "DynamicMFG",
+                  "true"
+                ],
+                [
+                  "XeMFG",
+                  "DynamicTargetFps",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "v": "auto6",
+              "label": "Automático até 6x",
+              "help": "Sobe até 6x só quando precisa. Vale com FPS base alto e monitor rápido.",
+              "set": [
+                [
+                  "XeMFG",
+                  "UnlockMFG",
+                  "true"
+                ],
+                [
+                  "XeMFG",
+                  "Source",
+                  "OptiScaler"
+                ],
+                [
+                  "XeMFG",
+                  "MaxInterpolatedFrames",
+                  "5"
+                ],
+                [
+                  "XeMFG",
+                  "DynamicMFG",
+                  "true"
+                ],
+                [
+                  "XeMFG",
+                  "DynamicTargetFps",
+                  "0"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "auto4"
+          }
         },
         {
           "id": "smooth",
@@ -1193,7 +1290,7 @@
         "checkedAt": "2026-12-21T05:19:30Z"
       },
       "verifiedAt": "2026-12-21T05:19:30Z",
-      "stars": 274,
+      "stars": 277,
       "updated": "2026-12-21T04:07:26Z",
       "issues": 3,
       "hint": "",
@@ -1266,7 +1363,7 @@
         "checkedAt": "2026-12-21T03:16:43Z"
       },
       "verifiedAt": "2026-12-21T03:16:43Z",
-      "stars": 884,
+      "stars": 885,
       "updated": "2026-09-04T16:16:10Z",
       "issues": 30,
       "hint": "",
@@ -1363,7 +1460,7 @@
         "checkedAt": "2026-12-21T03:16:59Z"
       },
       "verifiedAt": "2026-12-21T03:16:59Z",
-      "stars": 109,
+      "stars": 110,
       "updated": "2026-10-19T22:29:49Z",
       "issues": 7,
       "hint": "",
@@ -1394,8 +1491,8 @@
             },
             {
               "v": "leve",
-              "label": "Leve",
-              "help": "Roda antes do upscaling e reaproveita o resultado entre os quadros: custa bem menos.",
+              "label": "Desempenho",
+              "help": "O modo que o autor mediu: antes do upscaling, a cada dois quadros. No teste dele, 75% mais FPS que o DLSS 5 normal, com quase todo o detalhe.",
               "set": [
                 [
                   "DlssNr",
@@ -1406,18 +1503,28 @@
                   "DlssNr",
                   "PreSr",
                   "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSrReduced",
+                  "false"
                 ],
                 [
                   "DlssNr",
                   "CacheEnabled",
                   "true"
+                ],
+                [
+                  "DlssNr",
+                  "CacheInterval",
+                  "2"
                 ]
               ]
             },
             {
-              "v": "completo",
-              "label": "Completo",
-              "help": "Roda em todo quadro, depois do upscaling: imagem mais firme, custa mais.",
+              "v": "x8",
+              "label": "Máximo de FPS (x8)",
+              "help": "FPS em primeiro lugar: antes do upscaling, em metade da resolução, a cada 8 quadros. No teste do autor, quase o dobro do DLSS 5 normal. Pode deixar rastro em movimento rápido.",
               "set": [
                 [
                   "DlssNr",
@@ -1427,6 +1534,48 @@
                 [
                   "DlssNr",
                   "PreSr",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSrReduced",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "WorkingScale",
+                  "0.5"
+                ],
+                [
+                  "DlssNr",
+                  "CacheEnabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "CacheInterval",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "v": "completo",
+              "label": "Qualidade",
+              "help": "Antes do upscaling, em todo quadro: todo o detalhe e menos tremulação, custa mais.",
+              "set": [
+                [
+                  "DlssNr",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSr",
+                  "true"
+                ],
+                [
+                  "DlssNr",
+                  "PreSrReduced",
                   "false"
                 ],
                 [
@@ -1834,36 +1983,36 @@
       ]
     },
     {
-      "id": "zachhembree-fsr-rr",
-      "name": "FSR Ray Regeneration",
-      "author": "ZachHembree",
-      "repo": "ZachHembree/OptiScaler",
-      "highlight": "Troca o DLSS Ray Reconstruction pelo FSR Ray Regeneration da AMD: ray tracing mais limpo em placas AMD.",
+      "id": "optirr",
+      "name": "FSR Ray Regeneration (OptiRR)",
+      "author": "LordRhysJones",
+      "repo": "LordRhysJones/OptiRR",
+      "highlight": "Troca o DLSS Ray Reconstruction pelo FSR Ray Regeneration da AMD, com menos pontinhos brilhando e imagem mais estável que a versão original. Feita principalmente no Cyberpunk 2077.",
       "gpu": "amd-intel",
       "needs": "",
-      "tag": "alpha-1",
-      "published": "2026-05-09T23:43:30Z",
+      "tag": "Beta-v0.1b1002",
+      "published": "2026-07-28T23:15:44Z",
       "prerelease": true,
       "files": [
         {
-          "name": "OptiScaler-FSR-RR-11.7z",
-          "url": "https://github.com/ZachHembree/OptiScaler/releases/download/alpha-1/OptiScaler-FSR-RR-11.7z",
-          "sha256": "ebd00d958257e2e03ceb057cb4b505dee0e3ca46c136db377db49db865cf3b58",
-          "size": 54089301
+          "name": "OptiScaler-FSR-RR-Improved-V0.1B-BUILD1002.zip",
+          "url": "https://github.com/LordRhysJones/OptiRR/releases/download/Beta-v0.1b1002/OptiScaler-FSR-RR-Improved-V0.1B-BUILD1002.zip",
+          "sha256": "ee021f0444dd3642503577658d603a2271d5802fb34825b21a73772715e8ddde",
+          "size": 123637261
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "link": "https://www.virustotal.com/gui/file/ebd00d958257e2e03ceb057cb4b505dee0e3ca46c136db377db49db865cf3b58",
-        "checkedAt": "2026-12-21T03:17:47Z"
+        "total": 66,
+        "link": "https://www.virustotal.com/gui/file/ee021f0444dd3642503577658d603a2271d5802fb34825b21a73772715e8ddde",
+        "checkedAt": "2026-12-21T18:23:31Z"
       },
-      "verifiedAt": "2026-12-21T03:17:47Z",
-      "stars": 40,
-      "updated": "2026-05-26T03:45:52Z",
+      "verifiedAt": "2026-12-21T18:23:31Z",
+      "stars": 0,
+      "updated": "2026-07-30T04:59:01Z",
       "issues": 0,
-      "hint": "Versão de teste (alpha). No jogo, ligue o ray tracing e o Ray Reconstruction: esta versão usa o FSR Ray Regeneration da AMD no lugar.",
+      "hint": "Versão de teste (beta). No jogo, ligue o ray tracing e o Ray Reconstruction: esta versão usa o FSR Ray Regeneration da AMD no lugar.",
       "features": []
     },
     {
@@ -1894,7 +2043,7 @@
       },
       "verifiedAt": "2026-12-21T03:18:07Z",
       "stars": 325,
-      "updated": "2026-12-21T04:31:07Z",
+      "updated": "2026-12-21T06:05:30Z",
       "issues": 51,
       "hint": "",
       "features": [
@@ -2071,6 +2220,110 @@
                 [
                   "DlssNr",
                   "Enabled",
+                  "true"
+                ]
+              ]
+            }
+          ],
+          "best": {
+            "default": "off"
+          }
+        }
+      ]
+    },
+    {
+      "id": "opennr",
+      "name": "OpenNR",
+      "author": "MatheusFerreiraS",
+      "repo": "MatheusFerreiraS/OpenNR-OptiScaler",
+      "highlight": "Feita para Radeon: roda o DLSS Super Resolution (presets K, L e M) na placa AMD usando o DLSS do próprio jogo, além do FSR 4.1.2 e do FSR Ray Regeneration.",
+      "gpu": "amd",
+      "needs": "",
+      "tag": "v0.7.2-opennr",
+      "published": "2026-12-09T01:07:48Z",
+      "prerelease": false,
+      "files": [
+        {
+          "name": "OptiScaler-0.7.2-opennr.zip",
+          "url": "https://github.com/MatheusFerreiraS/OpenNR-OptiScaler/releases/download/v0.7.2-opennr/OptiScaler-0.7.2-opennr.zip",
+          "sha256": "93b5a3fd65a13bd9964b6f798fb5fe8182e92d7ada29ad6a2a12898e58ad4c38",
+          "size": 159131843
+        }
+      ],
+      "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "link": "https://www.virustotal.com/gui/file/93b5a3fd65a13bd9964b6f798fb5fe8182e92d7ada29ad6a2a12898e58ad4c38",
+        "checkedAt": "2026-12-21T18:23:47Z"
+      },
+      "verifiedAt": "2026-12-21T18:23:47Z",
+      "stars": 51,
+      "updated": "2026-12-09T01:07:26Z",
+      "issues": 0,
+      "hint": "O Neural Rendering desta versão precisa do instalador próprio do OpenNR (ele monta os arquivos no seu PC); pelo Gatsu ela entra com o DLSS Super Resolution na AMD.",
+      "features": [
+        {
+          "id": "opensr",
+          "title": "DLSS Super Resolution na AMD (OpenSR)",
+          "families": [
+            "rdna4",
+            "rdna3"
+          ],
+          "help": "Usa a rede do DLSS da NVIDIA, tirada do próprio jogo, na placa AMD no lugar do FSR. Precisa que o jogo tenha o DLSS 310.5 ou mais novo; se não der, o jogo fica com o FSR sozinho. Na RX 9000 é o normal; na RX 7000 ainda é experimental.",
+          "options": [
+            {
+              "v": "off",
+              "label": "Desligado",
+              "help": "Fica o FSR.",
+              "set": [
+                [
+                  "OpenSR",
+                  "Enabled",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "v": "k",
+              "label": "Preset K",
+              "help": "O mais leve.",
+              "set": [
+                [
+                  "OpenSR",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "OpenSR",
+                  "Preset",
+                  "K"
+                ],
+                [
+                  "OpenSR",
+                  "Fast",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "v": "l",
+              "label": "Preset L",
+              "help": "Mais novo e mais pesado: imagem mais firme.",
+              "set": [
+                [
+                  "OpenSR",
+                  "Enabled",
+                  "true"
+                ],
+                [
+                  "OpenSR",
+                  "Preset",
+                  "L"
+                ],
+                [
+                  "OpenSR",
+                  "Fast",
                   "true"
                 ]
               ]
