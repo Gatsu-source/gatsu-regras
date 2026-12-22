@@ -945,7 +945,7 @@
         "checkedAt": "2026-12-21T18:23:14Z"
       },
       "verifiedAt": "2026-12-21T18:23:14Z",
-      "stars": 134,
+      "stars": 135,
       "updated": "2026-12-21T15:53:15Z",
       "issues": 8,
       "hint": "",
@@ -1271,27 +1271,27 @@
       "highlight": "A versão de teste oficial, montada todo dia: o OptiScaler 10 com as novidades antes de chegarem na versão estável.",
       "gpu": "todas",
       "needs": "",
-      "tag": "nightly-20261221",
-      "published": "2026-12-21T04:07:27Z",
+      "tag": "nightly-20261222",
+      "published": "2026-12-22T04:07:19Z",
       "prerelease": true,
       "files": [
         {
-          "name": "OptiScaler_v10.0.0-pre1_20261221_08d1e649.7z",
-          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261221/OptiScaler_v10.0.0-pre1_20261221_08d1e649.7z",
-          "sha256": "f68d9f2d0888ca60d83f7e951345e212eccf371ea26f65492fbd5d6b77dc7dbd",
-          "size": 73029580
+          "name": "OptiScaler_v10.0.0-pre1_20261222_b1efe62b.7z",
+          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261222/OptiScaler_v10.0.0-pre1_20261222_b1efe62b.7z",
+          "sha256": "d6fff73d437bfbdb22a997c34bcdec55469fa2d1ebd77e8333d8f324d788b808",
+          "size": 73036703
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 61,
-        "link": "https://www.virustotal.com/gui/file/f68d9f2d0888ca60d83f7e951345e212eccf371ea26f65492fbd5d6b77dc7dbd",
-        "checkedAt": "2026-12-21T05:19:30Z"
+        "total": 63,
+        "link": "https://www.virustotal.com/gui/file/d6fff73d437bfbdb22a997c34bcdec55469fa2d1ebd77e8333d8f324d788b808",
+        "checkedAt": "2026-12-22T07:08:59Z"
       },
-      "verifiedAt": "2026-12-21T05:19:30Z",
-      "stars": 277,
-      "updated": "2026-12-21T04:07:26Z",
+      "verifiedAt": "2026-12-22T07:08:59Z",
+      "stars": 278,
+      "updated": "2026-12-22T04:07:18Z",
       "issues": 3,
       "hint": "",
       "features": [
@@ -2023,27 +2023,27 @@
       "highlight": "DLSS 5 Neural Rendering com visuais prontos, até em jogos sem DLSS, e Frame Gen (DLSS, XeFG e FSR) em DX11, DX12 e Vulkan. Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
       "gpu": "todas",
       "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
-      "tag": "v0.1.43",
-      "published": "2026-12-20T04:41:58Z",
-      "prerelease": false,
+      "tag": "nightly",
+      "published": "2026-12-22T04:32:56Z",
+      "prerelease": true,
       "files": [
         {
-          "name": "v0.1.43-Optiscaler-F5.zip",
-          "url": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/download/v0.1.43/v0.1.43-Optiscaler-F5.zip",
-          "sha256": "405646d9a7d931cc841d3906ae92b15e2496edd0e3fdfaaf880fbe21b0edcbb5",
-          "size": 206173436
+          "name": "OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261222.zip",
+          "url": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/download/nightly/OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261222.zip",
+          "sha256": "bc6be3aac32eb4f0150dfe491670e03708160225211a124e9b18062c4e0b2142",
+          "size": 201162552
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "link": "https://www.virustotal.com/gui/file/405646d9a7d931cc841d3906ae92b15e2496edd0e3fdfaaf880fbe21b0edcbb5",
-        "checkedAt": "2026-12-21T03:18:07Z"
+        "total": 67,
+        "link": "https://www.virustotal.com/gui/file/bc6be3aac32eb4f0150dfe491670e03708160225211a124e9b18062c4e0b2142",
+        "checkedAt": "2026-12-22T07:11:39Z"
       },
-      "verifiedAt": "2026-12-21T03:18:07Z",
+      "verifiedAt": "2026-12-22T07:11:39Z",
       "stars": 325,
-      "updated": "2026-12-21T18:27:13Z",
+      "updated": "2026-12-22T04:32:56Z",
       "issues": 48,
       "hint": "",
       "features": [
