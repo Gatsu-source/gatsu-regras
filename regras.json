@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "_info": "Regras do Gatsu Optimizer. Só são aceitos IDs de ajustes que existem no programa e valores dentro dos limites deles. Nunca comandos.",
   "tweaks": [
     {
@@ -945,9 +945,9 @@
         "checkedAt": "2026-12-21T18:23:14Z"
       },
       "verifiedAt": "2026-12-21T18:23:14Z",
-      "stars": 135,
+      "stars": 137,
       "updated": "2026-12-21T15:53:15Z",
-      "issues": 8,
+      "issues": 9,
       "hint": "",
       "features": [
         {
@@ -1271,27 +1271,27 @@
       "highlight": "A versão de teste oficial, montada todo dia: o OptiScaler 10 com as novidades antes de chegarem na versão estável.",
       "gpu": "todas",
       "needs": "",
-      "tag": "nightly-20261222",
-      "published": "2026-12-22T04:07:19Z",
+      "tag": "nightly-20261223",
+      "published": "2026-12-23T04:07:11Z",
       "prerelease": true,
       "files": [
         {
-          "name": "OptiScaler_v10.0.0-pre1_20261222_b1efe62b.7z",
-          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261222/OptiScaler_v10.0.0-pre1_20261222_b1efe62b.7z",
-          "sha256": "d6fff73d437bfbdb22a997c34bcdec55469fa2d1ebd77e8333d8f324d788b808",
-          "size": 73036703
+          "name": "OptiScaler_v10.0.0-pre1_20261223_95629fa3.7z",
+          "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261223/OptiScaler_v10.0.0-pre1_20261223_95629fa3.7z",
+          "sha256": "7d89275d7dbba9a2badaaab362569198e9de8d58a20c624530d876d313e70ad7",
+          "size": 73040160
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
         "total": 63,
-        "link": "https://www.virustotal.com/gui/file/d6fff73d437bfbdb22a997c34bcdec55469fa2d1ebd77e8333d8f324d788b808",
-        "checkedAt": "2026-12-22T07:08:59Z"
+        "link": "https://www.virustotal.com/gui/file/7d89275d7dbba9a2badaaab362569198e9de8d58a20c624530d876d313e70ad7",
+        "checkedAt": "2026-12-23T08:22:50Z"
       },
-      "verifiedAt": "2026-12-22T07:08:59Z",
-      "stars": 278,
-      "updated": "2026-12-22T04:07:18Z",
+      "verifiedAt": "2026-12-23T08:22:50Z",
+      "stars": 282,
+      "updated": "2026-12-23T04:07:10Z",
       "issues": 3,
       "hint": "",
       "features": [
@@ -1363,7 +1363,7 @@
         "checkedAt": "2026-12-21T03:16:43Z"
       },
       "verifiedAt": "2026-12-21T03:16:43Z",
-      "stars": 885,
+      "stars": 886,
       "updated": "2026-09-04T16:16:10Z",
       "issues": 30,
       "hint": "",
@@ -1460,7 +1460,7 @@
         "checkedAt": "2026-12-21T03:16:59Z"
       },
       "verifiedAt": "2026-12-21T03:16:59Z",
-      "stars": 110,
+      "stars": 113,
       "updated": "2026-10-19T22:29:49Z",
       "issues": 7,
       "hint": "",
@@ -2024,26 +2024,26 @@
       "gpu": "todas",
       "needs": "Precisa do arquivo do DLSS 5 da NVIDIA (nvngx_dlssnr.dll), que não vem junto.",
       "tag": "nightly",
-      "published": "2026-12-22T04:32:56Z",
+      "published": "2026-12-23T04:27:55Z",
       "prerelease": true,
       "files": [
         {
-          "name": "OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261222.zip",
-          "url": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/download/nightly/OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261222.zip",
-          "sha256": "bc6be3aac32eb4f0150dfe491670e03708160225211a124e9b18062c4e0b2142",
-          "size": 201162552
+          "name": "OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261223.zip",
+          "url": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/download/nightly/OptiScaler-DLSSNR-F5-v0.1.43-nightly-20261223.zip",
+          "sha256": "35205f2055fc03bd6bd6559fd3643bb2af71ee190819a29a51c2ce169f6dbb46",
+          "size": 201158185
         }
       ],
       "vt": {
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "link": "https://www.virustotal.com/gui/file/bc6be3aac32eb4f0150dfe491670e03708160225211a124e9b18062c4e0b2142",
-        "checkedAt": "2026-12-22T07:11:39Z"
+        "total": 43,
+        "link": "https://www.virustotal.com/gui/file/35205f2055fc03bd6bd6559fd3643bb2af71ee190819a29a51c2ce169f6dbb46",
+        "checkedAt": "2026-12-23T08:27:54Z"
       },
-      "verifiedAt": "2026-12-22T07:11:39Z",
+      "verifiedAt": "2026-12-23T08:27:54Z",
       "stars": 325,
-      "updated": "2026-12-22T04:32:56Z",
+      "updated": "2026-12-23T05:32:27Z",
       "issues": 48,
       "hint": "",
       "features": [
